@@ -1,0 +1,45 @@
+question,expected_intent
+지난주 생산 얼마나 늘었어?,compare
+지난주 생산 어땠어?,compare
+9월 떡류는?,compare
+이번 달 수제비 생산량,compare
+최근 4주 떡볶이 실적 비교,compare
+9월 대비 10월 면류 생산,compare
+추석 주 생산 얼마나 줄었어?,compare
+지난달 하루 평균 생산,compare
+지난달 생산이 줄어든 이유가 뭐야?,reason
+9월 면류 왜 줄었어?,reason
+추석 주에 떡국떡 왜 늘었어?,reason
+8월 냉쫄면 생산 줄어든 원인,reason
+계획보다 많이 만든 품목은?,plan
+계획보다 적게 만든 품목은?,plan
+9월 계획 대비 실적은?,plan
+지난주 떡류 달성률,plan
+냉면1kg 요즘 왜 안 만들어?,status
+냉면1kg 어때?,status
+쫄면1kg 상태,status
+9월 많이 만든 품목 3개,rank
+지난주 생산 상위 5개,rank
+지난달 떡류 적게 만든 품목,rank
+8월 면류 순위,rank
+9월 가장 많이 만든 분류는?,rank
+최근 4주 제일 많이 만든 품목 10개,rank
+이번 주 떡볶이 얼마나 만들어?,forecast
+다음 주 예측은?,forecast
+왜 그렇게 예측했어?,explain
+예측 얼마나 맞아?,accuracy
+불량률 어때?,quality
+재고 얼마나 남았어?,nodata
+면류 최근 8주 추이,trend
+떡볶이 생산 흐름,trend
+9월 면류랑 떡류 비교,pair
+지난주 떡볶이 vs 수제비,pair
+작년 대비 생산,noperiod
+오늘 날씨 어때,unknown
+이번 주가 지난주보다 많아?,forecast
+지난주가 제일 많았어?,trend
+9월이 제일 적었어?,trend
+지난주 가장 많이 늘어난 분류는?,rank
+지난달 가장 많이 줄어든 품목은?,rank
+가장 많이 만든 달은?,trend
+올해 가장 많이 만든 달은?,trend

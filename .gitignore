@@ -1,0 +1,32 @@
+# 회사 데이터와 계산 결과 (올리지 않음)
+제공데이터셋/
+전처리/*.csv
+외부데이터/raw/
+외부데이터/정리본/*.csv
+모델링/results/
+결과물/plancast/data/
+*.xlsx
+
+# 품목 코드 규칙 (회사 정보)
+private_rules.json
+
+# 로그인 계정
+config.yaml
+
+# 비전 원본 사진과 모델 파일 (올리지 않음)
+*.png
+*.jpg
+*.jpeg
+*.JPG
+*.ckpt
+*.pt
+*.hdict
+!결과물/plancast/static/*.png
+
+# 그 밖
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+비전2/scripts/out/
+비전2/scripts/count_out/

@@ -1,0 +1,7 @@
+{
+  "brand": "회사이름",
+  "fixes": [["00001", "2026-01-01", 1000, 100]],
+  "seasonal_items": ["00002"],
+  "plan_fixed_items": ["00003"],
+  "exclude_items": ["00004"]
+}

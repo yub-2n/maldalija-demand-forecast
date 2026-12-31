@@ -1,0 +1,18 @@
+fastapi>=0.110
+uvicorn>=0.27
+pandas>=2.0
+numpy>=1.24
+openpyxl>=3.1
+bcrypt>=4.0
+pyyaml>=6.0
+reportlab>=4.0,<4.3; python_version < "3.10"
+reportlab>=4.0; python_version >= "3.10"
+certifi>=2023.0
+# 팀 모델(모델링/predict.py)용 (12/4). 없으면 앱은 기준모델로 돌아가요
+# 12/7 버전 고정 (결정 #4, 모델 연결 담당 확인): statsmodels 0.14.6은 파이썬 3.9~3.14 설치 파일 있음, pandas 2·3 모두 열리고 공식 숫자와 같음 (분류 WAPE 18.13%, 적중률 73.81%)
+# 0.14.4는 scipy 1.16 이후에서 안 열리고, 0.14.5는 pandas 3에서 안 열려서 0.14.6으로. lightgbm 모델(LGBMRegressor)은 scikit-learn이 있어야 열려요
+lightgbm==4.6.0
+statsmodels==0.14.6
+scikit-learn>=1.0
+# 앱 창(desktop.py, 더블클릭 실행)용 (12/16). 없으면 브라우저로 열려요. 윈도우는 pythonnet, 맥은 pyobjc가 같이 깔려요
+pywebview==6.2.1

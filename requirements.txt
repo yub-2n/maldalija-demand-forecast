@@ -1,0 +1,8 @@
+# 전처리와 수요예측 모델링용 (비전 AI는 구글 코랩에서 실행, PlanCast는 결과물/plancast/requirements.txt)
+pandas>=2.0
+numpy>=1.24
+openpyxl>=3.1
+lightgbm==4.6.0
+statsmodels==0.14.6
+scikit-learn>=1.0
+optuna

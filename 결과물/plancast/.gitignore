@@ -1,0 +1,10 @@
+# 앱이 켜질 때 만드는 캐시와 입력 기록
+data/
+static/photos/
+
+# 로그인 계정
+config.yaml
+
+__pycache__/
+*.pyc
+.DS_Store
